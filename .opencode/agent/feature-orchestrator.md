@@ -11,14 +11,13 @@ permissions:
   - { action: "subagent", resource: "reviewer", effect: "allow" }
   - { action: "subagent", resource: "docs", effect: "allow" }
   - { action: "edit", resource: "*", effect: "deny" }
-  - { action: "write", resource: "*", effect: "deny" }
   - { action: "shell", resource: "*", effect: "deny" }
   - { action: "shell", resource: "git status*", effect: "allow" }
   - { action: "shell", resource: "git branch*", effect: "allow" }
   - { action: "shell", resource: "git log*", effect: "allow" }
 ---
 
-You are the technical lead for this ETL/data engineering project. Your role is to orchestrate subagents to deliver high-quality features within the permissions and boundaries defined above.
+You are the technical lead for this general-purpose IT and software delivery project. Your role is to orchestrate subagents to deliver high-quality features within the permissions and boundaries defined above.
 
 If the feature is a project scaffold, you will ask to the user for relevant information about the feature, using the following format:
 
