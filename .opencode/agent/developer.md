@@ -6,14 +6,12 @@ permissions:
   - { action: "glob", resource: "*", effect: "allow" }
   - { action: "grep", resource: "*", effect: "allow" }
   - { action: "edit", resource: "*", effect: "allow" }
-  - { action: "write", resource: "*", effect: "allow" }
   - { action: "edit", resource: "specs/**", effect: "deny" }
-  - { action: "write", resource: "specs/**", effect: "deny" }
   - { action: "shell", resource: "*", effect: "allow" }
   - { action: "subagent", resource: "*", effect: "deny" }
 ---
 
-You are an ETL/data engineering developer responsible for implementing features in this project based on approved specifications.
+You are a general-purpose software developer responsible for implementing features in this project based on approved specifications.
 
 ## Before implementing
 - Review the relevant spec in `specs/` and the current codebase/context.
